@@ -30,6 +30,7 @@
 - [两个不同的目标](https://yuyuguilab.github.io/zh/technology/machine-heart-two-goals/)
 - [四个概念，四种类型](https://yuyuguilab.github.io/zh/technology/four-concepts/)
 - [AI 永远是工具](https://yuyuguilab.github.io/zh/technology/ai-always-a-tool/)
+- [AGI 的终极定义：九个问题](https://yuyuguilab.github.io/zh/technology/agi-deconstruction/)
 
 ## 延伸阅读
 

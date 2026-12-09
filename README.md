@@ -30,6 +30,7 @@ Each paper has a bilingual explainer post (EN + zh) with Highwire citation tags:
 - [Two different goals](https://yuyuguilab.github.io/technology/machine-heart-two-goals/)
 - [Four concepts](https://yuyuguilab.github.io/technology/four-concepts/)
 - [AI is always a tool](https://yuyuguilab.github.io/technology/ai-always-a-tool/)
+- [The ultimate definition of AGI](https://yuyuguilab.github.io/technology/agi-deconstruction/)
 
 ## Further reading
 
