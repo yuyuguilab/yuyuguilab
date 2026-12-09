@@ -4,7 +4,7 @@
 
 **YYG Strategy Lab**——余玉桂（ORCID [0009-0001-7217-4179](https://orcid.org/0009-0001-7217-4179)）的独立研究项目。
 
-八篇论文，一个纲领：**AGI 人本拟合论**——AGI 应当以人类实践、而非作品为测量基准；前沿 AI 话语的真正瓶颈是概念混乱（世界模型、机器之心、AGI 本身）。
+九篇论文，一个纲领：**AGI 人本拟合论**——AGI 应当以人类实践、而非作品为测量基准；前沿 AI 话语的真正瓶颈是概念混乱（世界模型、机器之心、AGI 本身）。
 
 | # | 论文 | DOI | 仓库 |
 |---|------|-----|------|
@@ -16,6 +16,7 @@
 | ⑥ | 世界模型：定义、澄清、区别与边界 | [10.5281/zenodo.24384106](https://doi.org/10.5281/zenodo.24384106) | [world-models](https://github.com/yuyuguilab/world-models) |
 | ⑦ | 具身智能：定义、澄清、判据与边界 | [10.5281/zenodo.24554632](https://doi.org/10.5281/zenodo.24554632) | [embodied-intelligence](https://github.com/yuyuguilab/embodied-intelligence) |
 | ⑧ | AI 永远是工具：操作自主性与实践归属 | [10.5281/zenodo.24744012](https://doi.org/10.5281/zenodo.24744012) | [ai-always-a-tool](https://github.com/yuyuguilab/ai-always-a-tool) |
+| ⑨ | AGI 的三个词：智能的形式定义、参照系的声明与可交换性 | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
 
 ## 双语讲解帖
 

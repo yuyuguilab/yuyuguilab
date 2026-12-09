@@ -4,7 +4,7 @@
 
 Independent research program on AGI concept analysis, theory construction, and AI R&D measurement, by **Yugui Yu** (余玉桂, ORCID [0009-0001-7217-4179](https://orcid.org/0009-0001-7217-4179)).
 
-Eight papers, one program: the **human-referential fitting theory** (AGI 人本拟合论) — the claim that AGI should be measured against human practice rather than works, and that concept confusion (world models, machine mind, AGI itself) is the real bottleneck of frontier AI discourse.
+Nine papers, one program: the **human-referential fitting theory** (AGI 人本拟合论) — the claim that AGI should be measured against human practice rather than works, and that concept confusion (world models, machine mind, AGI itself) is the real bottleneck of frontier AI discourse.
 
 | # | Paper | DOI | Repo |
 |---|-------|-----|------|
@@ -16,6 +16,7 @@ Eight papers, one program: the **human-referential fitting theory** (AGI 人本�
 | ⑥ | World Models: Definition, Clarification, Distinction, and Boundaries | [10.5281/zenodo.24384106](https://doi.org/10.5281/zenodo.24384106) | [world-models](https://github.com/yuyuguilab/world-models) |
 | ⑦ | Embodied Intelligence: Definition, Clarification, Criteria, and Boundaries | [10.5281/zenodo.24554632](https://doi.org/10.5281/zenodo.24554632) | [embodied-intelligence](https://github.com/yuyuguilab/embodied-intelligence) |
 | ⑧ | AI Is Always a Tool: Operational Autonomy and Practice Attribution | [10.5281/zenodo.24744012](https://doi.org/10.5281/zenodo.24744012) | [ai-always-a-tool](https://github.com/yuyuguilab/ai-always-a-tool) |
+| ⑨ | AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
 
 ## Bilingual explainers
 
