@@ -17,6 +17,7 @@
 | ⑦ | 具身智能：定义、澄清、判据与边界 | [10.5281/zenodo.24554632](https://doi.org/10.5281/zenodo.24554632) | [embodied-intelligence](https://github.com/yuyuguilab/embodied-intelligence) |
 | ⑧ | AI 永远是工具：操作自主性与实践归属 | [10.5281/zenodo.24744012](https://doi.org/10.5281/zenodo.24744012) | [ai-always-a-tool](https://github.com/yuyuguilab/ai-always-a-tool) |
 | ⑨ | AGI 的三个词：智能的形式定义、参照系的声明与可交换性 | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
+| ⑩ | 情感智能：定义、澄清、判据与边界 | [10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040) | [emotional-intelligence](https://github.com/yuyuguilab/emotional-intelligence) |
 
 ## 双语讲解帖
 
