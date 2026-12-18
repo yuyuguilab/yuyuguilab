@@ -32,6 +32,7 @@
 - [四个概念，四种类型](https://yuyuguilab.github.io/zh/technology/four-concepts/)
 - [AI 永远是工具](https://yuyuguilab.github.io/zh/technology/ai-always-a-tool/)
 - [AGI 的终极定义：九个问题](https://yuyuguilab.github.io/zh/technology/agi-deconstruction/)
+- [情感智能的高分，证明的是接近，不是能力](https://yuyuguilab.github.io/zh/technology/emotional-intelligence/)
 
 ## 延伸阅读
 

@@ -32,6 +32,7 @@ Each paper has a bilingual explainer post (EN + zh) with Highwire citation tags:
 - [Four concepts](https://yuyuguilab.github.io/technology/four-concepts/)
 - [AI is always a tool](https://yuyuguilab.github.io/technology/ai-always-a-tool/)
 - [The ultimate definition of AGI](https://yuyuguilab.github.io/technology/agi-deconstruction/)
+- [Emotional intelligence: high scores show closeness, not ability](https://yuyuguilab.github.io/technology/emotional-intelligence/)
 
 ## Further reading
 
