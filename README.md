@@ -4,7 +4,7 @@
 
 Independent research program on AGI concept analysis, theory construction, and AI R&D measurement, by **Yugui Yu** (余玉桂, ORCID [0009-0001-7217-4179](https://orcid.org/0009-0001-7217-4179)).
 
-Nine papers, one program: the **human-referential fitting theory** (AGI 人本拟合论) — the claim that AGI should be measured against human practice rather than works, and that concept confusion (world models, machine mind, AGI itself) is the real bottleneck of frontier AI discourse.
+Eleven papers, one program: the **human-referential fitting theory** (AGI 人本拟合论) — the claim that AGI should be measured against human practice rather than works, and that concept confusion (world models, machine mind, AGI itself) is the real bottleneck of frontier AI discourse.
 
 | # | Paper | DOI | Repo |
 |---|-------|-----|------|
@@ -22,7 +22,7 @@ Nine papers, one program: the **human-referential fitting theory** (AGI 人本�
 
 ## Bilingual explainers
 
-Each paper has a bilingual explainer post (EN + zh) with Highwire citation tags:
+Each paper has a bilingual explainer post (EN + zh):
 
 - [OpenAI jagged frontier report — a reading](https://yuyuguilab.github.io/technology/openai-jagged-frontier/)
 - [World models are a function, not a class of entities](https://yuyuguilab.github.io/technology/world-models/)
@@ -34,6 +34,7 @@ Each paper has a bilingual explainer post (EN + zh) with Highwire citation tags:
 - [AI is always a tool](https://yuyuguilab.github.io/technology/ai-always-a-tool/)
 - [The ultimate definition of AGI](https://yuyuguilab.github.io/technology/agi-deconstruction/)
 - [Emotional intelligence: high scores show closeness, not ability](https://yuyuguilab.github.io/technology/emotional-intelligence/)
+- [Social intelligence: one score, two readings](https://yuyuguilab.github.io/technology/social-intelligence/)
 
 ## Further reading
 

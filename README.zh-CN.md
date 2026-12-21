@@ -4,7 +4,7 @@
 
 **YYG Strategy Lab**——余玉桂（ORCID [0009-0001-7217-4179](https://orcid.org/0009-0001-7217-4179)）的独立研究项目。
 
-九篇论文，一个纲领：**AGI 人本拟合论**——AGI 应当以人类实践、而非作品为测量基准；前沿 AI 话语的真正瓶颈是概念混乱（世界模型、机器之心、AGI 本身）。
+十一篇论文，一个纲领：**AGI 人本拟合论**——AGI 应当以人类实践、而非作品为测量基准；前沿 AI 话语的真正瓶颈是概念混乱（世界模型、机器之心、AGI 本身）。
 
 | # | 论文 | DOI | 仓库 |
 |---|------|-----|------|
@@ -22,7 +22,7 @@
 
 ## 双语讲解帖
 
-每篇论文均有中英双语讲解帖（含 Highwire 引用标签）：
+每篇论文均有中英双语讲解帖：
 
 - [OpenAI 研发加速报告评读：智能体拿走了执行，人类留下了判据](https://yuyuguilab.github.io/zh/technology/openai-jagged-frontier/)
 - [世界模型是一种功能，不是一类实体](https://yuyuguilab.github.io/zh/technology/world-models/)
@@ -34,6 +34,7 @@
 - [AI 永远是工具](https://yuyuguilab.github.io/zh/technology/ai-always-a-tool/)
 - [AGI 的终极定义：九个问题](https://yuyuguilab.github.io/zh/technology/agi-deconstruction/)
 - [情感智能的高分，证明的是接近，不是能力](https://yuyuguilab.github.io/zh/technology/emotional-intelligence/)
+- [社会智能：一个分数，两套读法](https://yuyuguilab.github.io/zh/technology/social-intelligence/)
 
 ## 延伸阅读
 
