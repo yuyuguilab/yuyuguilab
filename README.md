@@ -18,6 +18,7 @@ Nine papers, one program: the **human-referential fitting theory** (AGI 人本�
 | ⑧ | AI Is Always a Tool: Operational Autonomy and Practice Attribution | [10.5281/zenodo.24744012](https://doi.org/10.5281/zenodo.24744012) | [ai-always-a-tool](https://github.com/yuyuguilab/ai-always-a-tool) |
 | ⑨ | AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
 | ⑩ | Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries | [10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040) | [emotional-intelligence](https://github.com/yuyuguilab/emotional-intelligence) |
+| ⑪ | Social Intelligence: Definition, Clarification, Criteria, and Boundaries | [10.5281/zenodo.25474482](https://doi.org/10.5281/zenodo.25474482) | [social-intelligence](https://github.com/yuyuguilab/social-intelligence) |
 
 ## Bilingual explainers
 

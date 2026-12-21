@@ -18,6 +18,7 @@
 | ⑧ | AI 永远是工具：操作自主性与实践归属 | [10.5281/zenodo.24744012](https://doi.org/10.5281/zenodo.24744012) | [ai-always-a-tool](https://github.com/yuyuguilab/ai-always-a-tool) |
 | ⑨ | AGI 的三个词：智能的形式定义、参照系的声明与可交换性 | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
 | ⑩ | 情感智能：定义、澄清、判据与边界 | [10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040) | [emotional-intelligence](https://github.com/yuyuguilab/emotional-intelligence) |
+| ⑪ | 社会智能：定义、澄清、判据与边界 | [10.5281/zenodo.25474482](https://doi.org/10.5281/zenodo.25474482) | [social-intelligence](https://github.com/yuyuguilab/social-intelligence) |
 
 ## 双语讲解帖
 
