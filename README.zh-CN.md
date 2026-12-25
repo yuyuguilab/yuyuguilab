@@ -4,7 +4,7 @@
 
 **YYG Strategy Lab**——余玉桂（ORCID [0009-0001-7217-4179](https://orcid.org/0009-0001-7217-4179)）的独立研究项目。
 
-十一篇论文，一个纲领：**AGI 人本拟合论**——AGI 应当以人类实践、而非作品为测量基准；前沿 AI 话语的真正瓶颈是概念混乱（世界模型、机器之心、AGI 本身）。
+十二篇论文，一个纲领：**AGI 人本拟合论**——AGI 应当以人类实践、而非作品为测量基准；前沿 AI 话语的真正瓶颈是概念混乱（世界模型、机器之心、AGI 本身）。
 
 | # | 论文 | DOI | 仓库 |
 |---|------|-----|------|
@@ -19,6 +19,7 @@
 | ⑨ | AGI 的三个词：智能的形式定义、参照系的声明与可交换性 | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
 | ⑩ | 情感智能：定义、澄清、判据与边界 | [10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040) | [emotional-intelligence](https://github.com/yuyuguilab/emotional-intelligence) |
 | ⑪ | 社会智能：定义、澄清、判据与边界 | [10.5281/zenodo.25474482](https://doi.org/10.5281/zenodo.25474482) | [social-intelligence](https://github.com/yuyuguilab/social-intelligence) |
+| ⑫ | 人工智能的泛化：定义、澄清、判据与边界 | [10.5281/zenodo.25618045](https://doi.org/10.5281/zenodo.25618045) | [ai-generalization](https://github.com/yuyuguilab/ai-generalization) |
 
 ## 双语讲解帖
 
@@ -35,6 +36,7 @@
 - [AGI 的终极定义：九个问题](https://yuyuguilab.github.io/zh/technology/agi-deconstruction/)
 - [情感智能的高分，证明的是接近，不是能力](https://yuyuguilab.github.io/zh/technology/emotional-intelligence/)
 - [社会智能：一个分数，两套读法](https://yuyuguilab.github.io/zh/technology/social-intelligence/)
+- [人工智能的泛化：方向不在泛化里](https://yuyuguilab.github.io/zh/technology/ai-generalization/)
 
 ## 延伸阅读
 

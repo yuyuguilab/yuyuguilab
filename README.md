@@ -4,7 +4,7 @@
 
 Independent research program on AGI concept analysis, theory construction, and AI R&D measurement, by **Yugui Yu** (余玉桂, ORCID [0009-0001-7217-4179](https://orcid.org/0009-0001-7217-4179)).
 
-Eleven papers, one program: the **human-referential fitting theory** (AGI 人本拟合论) — the claim that AGI should be measured against human practice rather than works, and that concept confusion (world models, machine mind, AGI itself) is the real bottleneck of frontier AI discourse.
+Twelve papers, one program: the **human-referential fitting theory** (AGI 人本拟合论) — the claim that AGI should be measured against human practice rather than works, and that concept confusion (world models, machine mind, AGI itself) is the real bottleneck of frontier AI discourse.
 
 | # | Paper | DOI | Repo |
 |---|-------|-----|------|
@@ -19,6 +19,7 @@ Eleven papers, one program: the **human-referential fitting theory** (AGI 人本
 | ⑨ | AGI in Three Words: The Formal Definition of Intelligence and the Exchangeability of Reference Frames | [10.5281/zenodo.25000897](https://doi.org/10.5281/zenodo.25000897) | [agi-deconstruction](https://github.com/yuyuguilab/agi-deconstruction) |
 | ⑩ | Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries | [10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040) | [emotional-intelligence](https://github.com/yuyuguilab/emotional-intelligence) |
 | ⑪ | Social Intelligence: Definition, Clarification, Criteria, and Boundaries | [10.5281/zenodo.25474482](https://doi.org/10.5281/zenodo.25474482) | [social-intelligence](https://github.com/yuyuguilab/social-intelligence) |
+| ⑫ | Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries | [10.5281/zenodo.25618045](https://doi.org/10.5281/zenodo.25618045) | [ai-generalization](https://github.com/yuyuguilab/ai-generalization) |
 
 ## Bilingual explainers
 
@@ -35,6 +36,7 @@ Each paper has a bilingual explainer post (EN + zh):
 - [The ultimate definition of AGI](https://yuyuguilab.github.io/technology/agi-deconstruction/)
 - [Emotional intelligence: high scores show closeness, not ability](https://yuyuguilab.github.io/technology/emotional-intelligence/)
 - [Social intelligence: one score, two readings](https://yuyuguilab.github.io/technology/social-intelligence/)
+- [Generalization in AI: the direction is not in the generalization](https://yuyuguilab.github.io/technology/ai-generalization/)
 
 ## Further reading
 
